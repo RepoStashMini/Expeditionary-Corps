@@ -1677,6 +1677,15 @@
 	},
 /turf/open/floor/iron/white/smooth_large,
 /area/centcom/interlink)
+"crI" = (
+/obj/effect/turf_decal/sand{
+	density = 1
+	},
+/obj/effect/decal/fakelattice,
+/turf/open/floor/mineral/plastitanium/pod/light{
+	density = 1
+	},
+/area/centcom/holding/cafepark)
 "crR" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 6
