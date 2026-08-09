@@ -71,13 +71,6 @@
 	else
 		give_important_for_life(equipping)
 
-/datum/species/plasmaman/get_scream_sound(mob/living/carbon/human)
-	return pick(
-		'sound/mobs/humanoids/plasmaman/plasmeme_scream_1.ogg',
-		'sound/mobs/humanoids/plasmaman/plasmeme_scream_2.ogg',
-		'sound/mobs/humanoids/plasmaman/plasmeme_scream_3.ogg',
-	)
-
 /datum/species/plasmaman/get_physical_attributes()
 	return "Плазмомены в буквальном смысле живут и дышат плазмой. Они самовозгораются при малейшем контакте с кислородом, \
 		и помимо всех вытекающих из этого трудностей, они крайне уязвимы к любому физическому урону из-за своей хрупкой структуры."

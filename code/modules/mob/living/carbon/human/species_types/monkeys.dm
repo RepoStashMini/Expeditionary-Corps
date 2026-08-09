@@ -54,13 +54,6 @@
 		return TRUE
 	return ..()
 
-/datum/species/monkey/get_scream_sound(mob/living/carbon/human/monkey)
-	return get_sfx(SFX_SCREECH)
-
-/datum/species/monkey/get_hiss_sound(mob/living/carbon/human/monkey)
-	return 'sound/mobs/humanoids/human/hiss/human_hiss.ogg'
-	// we're both great apes, or something..
-
 /datum/species/monkey/get_physical_attributes()
 	return "Обезьяны очень юркие, способны пролезать в вентиляцию и куда более ловкие, чем люди... но только когда дело касается воровства. \
 		Обычные обезьяны не умеют управлять механизмами или использовать большинство инструментов своими лапами, но необычайно умные приматы — или те, кто раньше был кем-то другим — вполне на это способны."
