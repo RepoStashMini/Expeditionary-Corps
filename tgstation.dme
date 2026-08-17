@@ -7609,6 +7609,7 @@
 #include "modular_nova\master_files\code\modules\client\preferences\footstep_sound.dm"
 #include "modular_nova\master_files\code\modules\client\preferences\hair_emissive.dm"
 #include "modular_nova\master_files\code\modules\client\preferences\headshot.dm"
+#include "modular_nova\master_files\code\modules\client\preferences\height.dm"
 #include "modular_nova\master_files\code\modules\client\preferences\laugh.dm"
 #include "modular_nova\master_files\code\modules\client\preferences\loadout_override_preference.dm"
 #include "modular_nova\master_files\code\modules\client\preferences\looc.dm"
