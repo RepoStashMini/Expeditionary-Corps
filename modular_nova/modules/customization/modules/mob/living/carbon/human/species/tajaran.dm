@@ -12,6 +12,8 @@
 		TRAIT_WATER_HATER,
 	)
 	mutanttongue = /obj/item/organ/tongue/cat/tajaran
+	// Tajarans used to get their bite from /obj/item/organ/tongue/cat before TG split fangs out into their own organ.
+	mutant_organs = list(/obj/item/organ/fangs/cat/tajaran)
 	inherent_biotypes = MOB_ORGANIC|MOB_HUMANOID
 
 	coldmod = 0.6
@@ -40,6 +42,9 @@
 /obj/item/organ/tongue/cat/tajaran
 	liked_foodtypes = GRAIN | MEAT
 	disliked_foodtypes = CLOTH
+
+/obj/item/organ/fangs/cat/tajaran
+	name = "tajaran fangs"
 
 
 /datum/species/tajaran/randomize_features()
