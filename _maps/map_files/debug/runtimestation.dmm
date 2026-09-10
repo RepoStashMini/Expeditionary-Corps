@@ -1080,7 +1080,8 @@
 /obj/structure/table,
 /obj/item/storage/box/prisoner,
 /obj/item/paper/guides/jobs/security/labor_camp,
-/turf/open/floor/iron/smooth,
+/obj/item/producepad,
+/turf/open/floor/iron,
 /area/station/security/brig)
 "hm" = (
 /obj/machinery/airalarm/directional/west,
