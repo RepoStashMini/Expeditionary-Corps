@@ -80,6 +80,14 @@
 			SPECIES_PERK_NAME = "Диета из гардероба",
 			SPECIES_PERK_DESC = "Моли могут питаться одеждой для насыщения и восстановления сил.",
 		),
+		/* // NOVA EDIT REMOVAL START - Nova moths do not have chest-arms
+		list(
+			SPECIES_PERK_TYPE = SPECIES_POSITIVE_PERK,
+			SPECIES_PERK_ICON = "hand-spock",
+			SPECIES_PERK_NAME = "Handy",
+			SPECIES_PERK_DESC = "Moths have extra hands on the front of their chests.",
+		),
+		*/ // NOVA EDIT REMOVAL END
 		list(
 			SPECIES_PERK_TYPE = SPECIES_NEGATIVE_PERK,
 			SPECIES_PERK_ICON = "fire",
@@ -93,6 +101,14 @@
 			SPECIES_PERK_DESC = "Молям необходима дополнительная защита глаз от вспышек (например, от флешек офицеров СБ или при сварке). \
 				Сварочные маски отлично для этого подойдут.",
 		),
+		/* // NOVA EDIT REMOVAL START - Nova moths do not use the tg fragility modifiers
+		list(
+			SPECIES_PERK_TYPE = SPECIES_NEGATIVE_PERK,
+			SPECIES_PERK_ICON = "face-dizzy",
+			SPECIES_PERK_NAME = "Fragile",
+			SPECIES_PERK_DESC = "Moth anatomy is fragile at their size, it's easier to seriously hurt them."
+		)
+		*/ // NOVA EDIT REMOVAL END
 	)
 
 	return to_add
