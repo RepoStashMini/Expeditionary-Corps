@@ -2829,7 +2829,7 @@
 "akb" = (
 /obj/machinery/disposal/bin,
 /obj/structure/disposalpipe/trunk,
-/obj/structure/sign/plaques/kiddie{
+/obj/structure/plaque/kiddie/developer{
 	desc = "An embossed piece of paper from the University of Nanotrasen at Portpoint.";
 	name = "\improper 'Diploma' frame";
 	pixel_y = 32
@@ -10558,7 +10558,7 @@
 /area/station/command/heads_quarters/nt_rep)
 "aLA" = (
 /obj/structure/closet/secure_closet/nanotrasen_consultant,
-/obj/structure/sign/plaques/kiddie/perfect_man{
+/obj/structure/plaque/kiddie/perfect_man{
 	pixel_y = 32
 	},
 /obj/structure/sign/calendar/directional/east,
@@ -20905,7 +20905,7 @@
 /obj/effect/turf_decal/trimline/purple/filled/line{
 	dir = 1
 	},
-/obj/structure/sign/plaques/kiddie/perfect_drone{
+/obj/structure/plaque/kiddie/perfect_drone{
 	pixel_y = 32
 	},
 /obj/machinery/light{
@@ -37976,7 +37976,7 @@
 	},
 /area/station/commons/lounge)
 "ebp" = (
-/obj/structure/sign/plaques/kiddie{
+/obj/structure/plaque/kiddie/developer{
 	desc = "It reads: PRIVATE EXHIBIT -  Please inquire with library staff for guided tours.";
 	name = "\improper Private Section Notice";
 	pixel_y = 32
@@ -84673,7 +84673,7 @@
 /obj/machinery/porta_turret/ai{
 	dir = 8
 	},
-/obj/structure/sign/plaques/kiddie{
+/obj/structure/plaque/kiddie/developer{
 	pixel_x = 32
 	},
 /turf/open/floor/iron/white,
@@ -101511,7 +101511,7 @@
 =======
 >>>>>>> cbb102ee238 (not first commit)
 "xJy" = (
-/obj/structure/sign/plaques/kiddie{
+/obj/structure/plaque/kiddie/developer{
 	desc = "An embossed piece of paper from the Third University of Harvard.";
 	name = "\improper 'Diploma' frame";
 	pixel_y = 32
