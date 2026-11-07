@@ -85,7 +85,7 @@
 	cost = CARGO_CRATE_VALUE * 4 //800 credits
 	contains = list(/obj/item/scratching_stone)
 	order_flags = ORDER_CONTRABAND
-	
+
 /datum/supply_pack/goody/ration
 	name = "Emergency Ration Single-Pack"
 	desc = "A single emergency ration, designed to be nutritious, filling, and to be edible across a wide range of crew species. \
