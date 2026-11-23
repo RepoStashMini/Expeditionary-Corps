@@ -64,17 +64,12 @@ SUBSYSTEM_DEF(research)
 	var/list/datum/scientific_partner/scientific_partners = list()
 
 /datum/controller/subsystem/research/Initialize()
-	initialize_all_techweb_designs()
-	initialize_all_techweb_nodes()
-	populate_ordnance_experiments()
-	new /datum/techweb/science
-	new /datum/techweb/admin
-	new /datum/techweb/oldstation
-	autosort_categories()
-	error_design = new
-	error_node = new
+/datum/controller/subsystem/research/Initialize()
+	initialize_designs()
+	initialize_nodes()
+	initialize_ordnance_experiments()
+	new /datum/techweb/science()
 	return SS_INIT_SUCCESS
-
 /datum/controller/subsystem/research/fire()
 	for(var/datum/techweb/techweb as anything in techwebs)
 		if(!techweb.should_generate_points)

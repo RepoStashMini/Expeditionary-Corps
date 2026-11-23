@@ -140,20 +140,10 @@
 			frequency = rand(MIN_EMOTE_PITCH, MAX_EMOTE_PITCH) * (1 + sqrt(abs(user.pitch)) * sign(user.pitch) * EMOTE_TTS_PITCH_MULTIPLIER)
 		else if(vary)
 			frequency = rand(MIN_EMOTE_PITCH, MAX_EMOTE_PITCH)
-		/* // NOVA EDIT REMOBAL START - Moving this into the 'else' below
 		if(use_sound_tokens && sound_wall_ignore)
 			playsoundtoken(source = user, soundin = tmp_sound, range = SOUND_RANGE, volume = sound_volume)
 		else
 			playsound(source = user,soundin = tmp_sound,vol = 50, vary = FALSE, ignore_walls = sound_wall_ignore, frequency = frequency)
-		*/ // NOVA EDIT REMOVAL END
-		// NOVA EDIT ADDITION START - Lewd emote prefs
-		if(running_emote_type & EMOTE_LEWD)
-			playsound_if_pref(source = user, soundin = tmp_sound, vol = sound_volume, vary = FALSE, frequency = frequency, pref_to_check = /datum/preference/toggle/erp/sounds)
-		else if(use_sound_tokens && sound_wall_ignore)
-			playsoundtoken(source = user, soundin = tmp_sound, range = SOUND_RANGE, volume = sound_volume)
-		else
-			playsound(source = user,soundin = tmp_sound,vol = sound_volume, vary = FALSE, ignore_walls = sound_wall_ignore, frequency = frequency)
-		// NOVA EDIT ADDITION END
 
 
 	var/is_important = running_emote_type & EMOTE_IMPORTANT
@@ -192,7 +182,7 @@
 
 		// AI-eye emotes
 		if(is_visual)
-			relay_visual_emote_to_ai_runechat(user, msg, space, pref_to_check) // NOVA EDIT CHANGE - ORIGINAL: relay_visual_emote_to_ai_runechat(user, msg)
+			relay_visual_emote_to_ai_runechat(user, msg, space) // NOVA EDIT CHANGE - ORIGINAL: relay_visual_emote_to_ai_runechat(user, msg)
 
 		return // Early exit so no dchat message
 
@@ -266,7 +256,7 @@
 	// NOVA EDIT ADDITION END
 
 	if(is_visual)
-		relay_visual_emote_to_ai_runechat(user, msg, space, pref_to_check) // NOVA EDIT CHANGE - ORIGINAL: relay_visual_emote_to_ai_runechat(user, msg)
+		relay_visual_emote_to_ai_runechat(user, msg, space) // NOVA EDIT CHANGE - ORIGINAL: relay_visual_emote_to_ai_runechat(user, msg)
 
 	if(!isnull(user.client))
 		var/dchatmsg = "<b>[user]</b>[space][msg]" // NOVA EDIT CHANGE - ORIGINAL: var/dchatmsg = "<b>[user]</b> [msg]"

@@ -17,7 +17,6 @@
 	worn_icon = 'modular_nova/master_files/icons/mob/clothing/under/medical.dmi'
 	worn_icon_digi = 'modular_nova/master_files/icons/mob/clothing/under/medical_digi.dmi'
 	supports_variations_flags = CLOTHING_DIGITIGRADE_VARIATION | CLOTHING_CERULEAN_MASK_LEGS
-	gets_cropped_on_taurs = FALSE
 	female_sprite_flags = FEMALE_UNIFORM_TOP_ONLY
 	can_adjust = TRUE
 	alt_covers_chest = TRUE

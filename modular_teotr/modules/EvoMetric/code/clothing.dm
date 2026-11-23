@@ -124,25 +124,3 @@
 	human_user.update_sight()
 	return CLICK_ACTION_SUCCESS
 
-
-/obj/item/clothing/glasses/trickblindfold/obsolete/ev_obsoletefold/t2
-	name = "black blindfold"
-	desc = "It has orange stripes on it, what does that mean?"
-	icon_state = "t2_ev_obsoletefold"
-	base_icon_state = "t2_ev_obsoletefold"
-	var/xray = FALSE
-	clothing_traits = list(TRAIT_MEDICAL_HUD, TRAIT_SECURITY_HUD, TRAIT_DIAGNOSTIC_HUD, TRAIT_REAGENT_SCANNER, TRAIT_RESEARCH_SCANNER)
-
-/obj/item/clothing/glasses/trickblindfold/obsolete/ev_obsoletefold/t2/click_alt(mob/user)
-	if(!ishuman(user))
-		return CLICK_ACTION_BLOCKING
-	if(xray)
-		vision_flags &= ~SEE_MOBS|SEE_OBJS
-		detach_clothing_traits(TRAIT_XRAY_VISION)
-	else
-		vision_flags |= SEE_MOBS|SEE_OBJS
-		attach_clothing_traits(TRAIT_XRAY_VISION)
-	xray = !xray
-	var/mob/living/carbon/human/human_user = user
-	human_user.update_sight()
-	return CLICK_ACTION_SUCCESS

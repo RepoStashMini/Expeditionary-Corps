@@ -143,7 +143,6 @@
 
 /datum/techweb_node/consoles/New()
 	unlocked_designs += list(
-		/datum/design/nif_service_tools,
 		/datum/design/id/visitor,
 	)
 	return ..()
@@ -166,21 +165,13 @@
 		/datum/design/meson_hud_projector,
 		/datum/design/science_hud_projector,
 		/datum/design/permit_hud,
-		/datum/design/nifsoft_money_sense,
-		/datum/design/nif_hud_kit,
-		/datum/design/nifsoft_hud/science,
-		/datum/design/nifsoft_hud/meson,
-		/datum/design/nifsoft_hud/medical,
-		/datum/design/nifsoft_hud/security,
-		/datum/design/nifsoft_hud/diagnostic,
-		/datum/design/nifsoft_hud/cargo,
 	)
 	return ..()
 
 ////////////////////////Medical////////////////////////
 /datum/techweb_node/surgery/New()
 	unlocked_designs += list(
-		/datum/design/nif_surgery_tools,
+//		/datum/design/nif_surgery_tools,
 	)
 	return ..()
 
@@ -217,8 +208,8 @@
 
 /datum/techweb_node/sec_equip/New()
 	unlocked_designs += list(
-		/datum/design/nifsoft_remover,
-		/datum/design/nif_detective_tools,
+//		/datum/design/nifsoft_remover,
+//		/datum/design/nif_detective_tools,
 
 	)
 	return ..()
@@ -268,7 +259,7 @@
 
 /datum/techweb_node/parts_upg/New()
 	unlocked_designs += list(
-		/datum/design/nif_general_tools,
+//		/datum/design/nif_general_tools,
 	)
 	return ..()
 
@@ -314,13 +305,11 @@
 /datum/techweb_node/robotics/New()
 	unlocked_designs += list(
 		/datum/design/borg_snack_dispenser,
-		/datum/design/mini_soulcatcher,
 	)
 	return ..()
 
 /datum/techweb_node/passive_implants/New()
 	unlocked_designs += list(
-		/datum/design/soulcatcher_device,
 		/datum/design/rsd_interface,
 		/datum/design/surgery/implant_phylactery,
 		/datum/design/surgery/implant_phylactery/mechanic,
@@ -433,11 +422,4 @@
 	nova_starting_node = FALSE
 
 /datum/techweb_node/unregulated_bluespace
-	nova_starting_node = FALSE
-
-// Tarkon
-/datum/techweb_node/tarkon
-	nova_starting_node = FALSE
-
-/datum/techweb_node/tarkonturret
 	nova_starting_node = FALSE

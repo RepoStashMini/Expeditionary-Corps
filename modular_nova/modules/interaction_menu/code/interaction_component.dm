@@ -1,5 +1,4 @@
 #define MECHANICAL_CATEGORY "Mechanical"
-#define VORE_ACT "Vore"
 
 /datum/component/interactable
 	/// A hard reference to the parent
@@ -100,25 +99,6 @@
 		descriptions[interaction.name] = interaction.description
 		colors[interaction.name] = interaction.color
 
-	// Main check to see if the user is even opted into bellies on this character.
-	if(TRAIT_PREDATORY in user._status_traits)
-		var/mob/living/carbon/human/human_user = user
-		// Pull the belly helper from the pred's belly quirk, if present.
-		var/datum/quirk/belly/bellyquirk = locate() in human_user.quirks
-		var/obj/item/belly_function/a_belly = bellyquirk?.the_bwelly
-		var/pred_mode = a_belly?.pred_mode || "Never"
-		// Targets currently use prefs rather than having a dedicated on-character object or datum.
-		var/prey_mode = self.client?.prefs?.read_preference(/datum/preference/choiced/erp_vore_prey_pref) || "Never"
-
-		// Don't offer vore if either party opts out, you're targeting yourself,
-		// or one of you is already inside the other.
-		var/already_nested = (self.loc in user.contents) || (user.loc in self.contents) || (self.loc?.loc == user) || (user.loc?.loc == self)
-		if(pred_mode != "Never" && prey_mode != "Never" && user != self && !already_nested && self.Adjacent(user))
-			LAZYADD(categories[MECHANICAL_CATEGORY], VORE_ACT)
-			categories[MECHANICAL_CATEGORY] = sort_list(categories[MECHANICAL_CATEGORY])
-			descriptions[VORE_ACT] = "Put someone in your belly - if they're cool with it."
-			colors[VORE_ACT] = "red"
-
 	// Sort category contents once
 	for (var/category in categories)
 		categories[category] = sort_list(categories[category])
@@ -161,35 +141,4 @@
 	if(action == "toggle_subtler")
 		use_subtler = !use_subtler
 		return TRUE
-
-	if(params["interaction"])
-		var/interaction_id = params["interaction"]
-		// Vore is a bespoke interaction added programmatically until such time as a better setup is figured out.
-		if(interaction_id == VORE_ACT)
-			// Grab the associated player mobs.
-			var/mob/living/carbon/human/source = locate(params["userref"])
-			var/mob/living/carbon/human/target = locate(params["selfref"])
-			if(!source.Adjacent(target))
-				source.show_message(span_warning("You can't eat someone with your mind- get next to them!"))
-				return FALSE
-			// Pull the belly object from the pred's belly quirk.
-			var/datum/quirk/belly/bellyquirk = locate() in source.quirks
-			var/obj/item/belly_function/a_belly = bellyquirk?.the_bwelly
-			// And if the belly object is there as expected, we move to the next phase: actually trying to nom.
-			if(a_belly != null)
-				a_belly.try_nom(target, source)
-				return TRUE
-			else
-				source.show_message(span_warning("Couldn't find the belly helper to try to do vore with- yell at an admin!"))
-				return
-		else if(GLOB.interaction_instances[interaction_id])
-			var/mob/living/carbon/human/user = locate(params["userref"])
-			if(!can_interact(GLOB.interaction_instances[interaction_id], user))
-				return FALSE
-			GLOB.interaction_instances[interaction_id].act(user, locate(params["selfref"]), use_subtler)
-			var/datum/component/interactable/interaction_component = user.GetComponent(/datum/component/interactable)
-			interaction_component.interact_last = world.time
-			interact_next = interaction_component.interact_last + INTERACTION_COOLDOWN
-			interaction_component.interact_next = interact_next
-			return TRUE
 

@@ -184,18 +184,6 @@
 	relevant_mutant_bodypart = FEATURE_TAIL
 	type_to_check = /datum/preference/toggle/mutant_toggle/tail
 
-/datum/preference/toggle/mutant_toggle/tail/is_accessible(datum/preferences/preferences)
-	return ..() && !preferences.has_taur_tail() && preferences.species_grows_legs()
-
-/datum/preference/choiced/mutant_choice/tail/is_part_enabled(datum/preferences/preferences)
-	return ..() && !preferences.has_taur_tail() && preferences.species_grows_legs()
-
-/datum/preference/tri_color/tail/is_accessible(datum/preferences/preferences)
-	return ..() && !preferences.has_taur_tail() && preferences.species_grows_legs()
-
-/datum/preference/tri_bool/tail/is_accessible(datum/preferences/preferences)
-	return ..() && !preferences.has_taur_tail() && preferences.species_grows_legs()
-
 /// Snouts
 
 /datum/preference/toggle/mutant_toggle/snout

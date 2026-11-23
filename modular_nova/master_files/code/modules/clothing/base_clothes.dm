@@ -49,11 +49,9 @@
 /obj/item/clothing/under
 	supports_variations_flags = CLOTHING_DIGITIGRADE_VARIATION
 	bodyshapes_with_variations = BODYSHAPE_DIGITIGRADE
-	gets_cropped_on_taurs = TRUE
 
 /obj/item/clothing/suit
 	supports_variations_flags = CLOTHING_DIGITIGRADE_VARIATION
-	gets_cropped_on_taurs = TRUE
 
 /obj/item/clothing/shoes
 	supports_variations_flags = CLOTHING_DIGITIGRADE_VARIATION

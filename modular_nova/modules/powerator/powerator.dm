@@ -256,5 +256,3 @@
 	tax = 10
 	icon_state = "powerator_dyne"
 	circuit = /obj/item/circuitboard/machine/powerator/interdyne
-
-#undef TECHWEB_NODE_POWERATOR
